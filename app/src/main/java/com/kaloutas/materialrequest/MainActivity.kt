@@ -433,6 +433,20 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun takePendingPhotos(): String = takePending()
+
+        // A Google Maps link from the page (a delivery or Ship to address): opened in the Maps app (or the browser).
+        // A WebView can't open a link in a new window itself. Only Google Maps links are accepted.
+        @JavascriptInterface
+        fun openMaps(url: String?) {
+            if (url == null || url.length > 2000 || !url.startsWith("https://www.google.com/maps/")) return
+            runOnUiThread {
+                try {
+                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                } catch (e: ActivityNotFoundException) {
+                    Toast.makeText(this@MainActivity, "No app to open the map.", Toast.LENGTH_LONG).show()
+                }
+            }
+        }
     }
 
     private fun isNetworkAvailable(): Boolean {
