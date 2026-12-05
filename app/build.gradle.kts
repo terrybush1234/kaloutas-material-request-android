@@ -24,15 +24,15 @@ android {
         applicationId = "com.kaloutas.materialrequest"
         minSdk = 24
         targetSdk = 36
-        versionCode = 82
-        versionName = "1.1"
+        versionCode = 83
+        versionName = "1.2"
 
-        // Replace with your published Apps Script Web App URL:
-        // Apps Script project -> Deploy -> Manage deployments -> Web app -> URL (ends in /exec)
+        // The Firebase version of JobLink (12/05/2026). The earlier JobLink address, to switch back:
+        // https://script.google.com/macros/s/AKfycbzPdc_a8zBjH8Oot0ojs8nW0rmPZhlNZvKjgPI1evt8ZJYfz6rZ2A6FJcXS1Y1Qp9f0GA/exec
         buildConfigField(
             "String",
             "WEB_APP_URL",
-            "\"https://script.google.com/macros/s/AKfycbzPdc_a8zBjH8Oot0ojs8nW0rmPZhlNZvKjgPI1evt8ZJYfz6rZ2A6FJcXS1Y1Qp9f0GA/exec\""
+            "\"https://script.google.com/macros/s/AKfycbzWkt82aysxjyTsJklidhPqvkQJLXx1Vk3vcQRU1Ft79vV2JScVtbgn2lyIPwcBS9B6/exec\""
         )
     }
 
