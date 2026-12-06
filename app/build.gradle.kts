@@ -24,15 +24,15 @@ android {
         applicationId = "com.kaloutas.materialrequest"
         minSdk = 24
         targetSdk = 36
-        versionCode = 83
-        versionName = "1.2"
+        versionCode = 84
+        versionName = "1.3"
 
-        // The Firebase version of JobLink (12/05/2026). The earlier JobLink address, to switch back:
-        // https://script.google.com/macros/s/AKfycbzPdc_a8zBjH8Oot0ojs8nW0rmPZhlNZvKjgPI1evt8ZJYfz6rZ2A6FJcXS1Y1Qp9f0GA/exec
+        // The live JobLink app (on Firestore since 12/06/2026). The DEV test copy, for a test build:
+        // https://script.google.com/macros/s/AKfycbzWkt82aysxjyTsJklidhPqvkQJLXx1Vk3vcQRU1Ft79vV2JScVtbgn2lyIPwcBS9B6/exec
         buildConfigField(
             "String",
             "WEB_APP_URL",
-            "\"https://script.google.com/macros/s/AKfycbzWkt82aysxjyTsJklidhPqvkQJLXx1Vk3vcQRU1Ft79vV2JScVtbgn2lyIPwcBS9B6/exec\""
+            "\"https://script.google.com/macros/s/AKfycbzPdc_a8zBjH8Oot0ojs8nW0rmPZhlNZvKjgPI1evt8ZJYfz6rZ2A6FJcXS1Y1Qp9f0GA/exec\""
         )
     }
 
